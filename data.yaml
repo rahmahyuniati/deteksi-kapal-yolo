@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Deteksi-Kapal-Nelayan']
+
+roboflow:
+  workspace: rahmahs-workspace
+  project: deteksi-kapal-nelayan
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/rahmahs-workspace/deteksi-kapal-nelayan/dataset/2
